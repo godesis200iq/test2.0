@@ -1,4 +1,4 @@
-# cto.new – Elite WebGL Engineering
+# Godes – Elite WebGL Engineering
 
 A cinematic WebGL experience engineered with production-grade discipline. Built to demonstrate technical excellence in frontend performance, architecture clarity, and scalability.
 

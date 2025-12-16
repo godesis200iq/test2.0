@@ -1,7 +1,7 @@
 {
-  "name": "cto-new-webgl",
+  "name": "godes-webgl",
   "version": "1.0.0",
-  "description": "Elite frontend WebGL experience engineered with production-grade discipline",
+  "description": "Godes – Elite frontend WebGL experience engineered with production-grade discipline",
   "type": "module",
   "scripts": {
     "dev": "vite",

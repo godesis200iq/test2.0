@@ -1,4 +1,4 @@
-# Development Guide – cto.new
+# Development Guide – Godes
 
 ## Getting Started
 
@@ -12,7 +12,7 @@
 ```bash
 # Clone the repository
 git clone <repo-url>
-cd cto-new-webgl
+cd godes-webgl
 
 # Install dependencies
 npm install

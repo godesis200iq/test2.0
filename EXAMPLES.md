@@ -1,4 +1,4 @@
-# Examples – cto.new WebGL Engine
+# Examples – Godes WebGL Engine
 
 ## Basic Setup
 

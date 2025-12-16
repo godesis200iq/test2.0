@@ -1,4 +1,4 @@
-# Architecture Guide – cto.new WebGL Engine
+# Architecture Guide – Godes WebGL Engine
 
 ## Design Philosophy
 
